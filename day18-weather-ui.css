@@ -1,0 +1,22 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+#weatherCard {
+  background-color: #fe6d01;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 8px;
+  color: white;
+  width: 250px;
+}
+
+body {
+  background-color: #00395d;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 50px;
+}
